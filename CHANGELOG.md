@@ -5,6 +5,30 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [2.0.6] - 2026-12-19
+
+### Security
+
+- vite 8.3.4 → 8.4.4. Closes GHSA-p4f5-76q4-ffq7, a critical advisory
+  about remote code execution through the network-exposed development
+  server. The shipped app never used it.
+- undici 8.11.2 → 8.12.3 (pulled in by jsdom, used only in tests). Closes
+  eight Dependabot alerts, including a TLS certificate-validation bypass.
+  The shipped app never used it.
+- write-excel-file 4.1.1 → 4.1.20. The archiver-node 9 that comes with it
+  drops the minimatch 10 chain four moderate advisories flagged (glob
+  denial of service and escaping edge cases). No release ever shipped the
+  vulnerable chain.
+
+### Changed
+
+- Dependency updates: react and react-dom 19.3.0 → 19.3.1, lucide-react
+  1.54 → 1.93, recharts 3.10 → 3.11, read-excel-file 9.3.12 → 9.3.29,
+  @fontsource/inter 5.3.0 → 5.3.2, @types/react 19.3.0 → 19.3.4,
+  @vitejs/plugin-react 6.1.2 → 6.2.1, vitest and @vitest/coverage-v8
+  5.0 → 5.1, msw 3.0.2 → 3.0.4 and @testing-library/user-event 14.6.7 →
+  14.6.8. All minor or patch, with no behaviour change.
+
 ## [2.0.5] - 2026-10-18
 
 ### Added
