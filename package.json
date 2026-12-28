@@ -16,12 +16,12 @@
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.2",
-    "lucide-react": "^1.93.0",
+    "lucide-react": "^1.96.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "read-excel-file": "^9.3.29",
+    "read-excel-file": "^9.3.32",
     "recharts": "^3.11.3",
-    "write-excel-file": "^4.1.17"
+    "write-excel-file": "^4.1.23"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "^7.0.1",
